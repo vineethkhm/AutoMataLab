@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b0b0f;
+  color: #eaeaea;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+button {
+  background: #1f1f2e;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+input {
+  background: #111;
+  color: #fff;
+  border: 1px solid #333;
+  padding: 6px;
+  border-radius: 4px;
+}
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0px rgba(37, 99, 235, 0.0);
+  }
+  50% {
+    transform: scale(1.08);
+    box-shadow: 0 0 12px rgba(37, 99, 235, 0.8);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0px rgba(37, 99, 235, 0.0);
+  }
+}
+
+.pulse {
+  animation: pulse 0.4s ease-in-out;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ✅ ADD THIS BLOCK */
+html, body, #root {
+  min-height: 100%;
+  overflow-y: auto;     /* 🔥 enables scrolling */
+}
+
+/* keep your existing styles */
+body {
+  background: #0b0b0f;
+  color: #eaeaea;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
